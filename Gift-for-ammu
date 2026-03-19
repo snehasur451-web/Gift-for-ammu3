@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার প্রিয় আম্মু - মারু</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;500;700&display=swap');
+
+        body { margin: 0; background: #080808; color: #fff; font-family: 'Hind Siliguri', sans-serif; overflow: hidden; height: 100vh; display: flex; justify-content: center; align-items: center; }
+        
+        /* Falling Hearts Animation */
+        .hearts-box { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+        .heart { position: absolute; color: #ff3860; animation: fall 4s linear infinite; top: -50px; font-size: 18px; opacity: 0.7; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity: 0; } }
+
+        .box { 
+            background: rgba(18, 18, 18, 0.98); 
+            padding: 25px; 
+            border-radius: 35px; 
+            border: 1px solid #333; 
+            width: 92%; 
+            max-width: 600px; 
+            z-index: 10; 
+            box-shadow: 0 0 50px rgba(241, 196, 15, 0.1); 
+            position: relative; 
+            overflow: hidden; 
+        }
+        
+        .slide-wrapper { 
+            display: flex; 
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); 
+            width: 1500%; 
+        }
+
+        .slide { 
+            width: 6.6666%; 
+            flex-shrink: 0; 
+            padding: 10px 20px; 
+            box-sizing: border-box; 
+            text-align: center;
+        }
+
+        .title { font-size: 2.3rem; color: #f1c40f; margin-bottom: 12px; font-weight: 700; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        
+        .content { 
+            text-align: justify; 
+            line-height: 2.2; 
+            font-size: 1.2rem; 
+            color: #f0f0f0; 
+            height: 380px; 
+            overflow-y: auto; 
+            margin: 15px 0; 
+            padding-right: 12px; 
+        }
+        .content::-webkit-scrollbar { width: 5px; }
+        .content::-webkit-scrollbar-thumb { background: #f1c40f; border-radius: 10px; }
+
+        .btn { 
+            background: #f1c40f; 
+            color: #000; 
+            border: none; 
+            padding: 14px 40px; 
+            border-radius: 60px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            font-size: 1.1rem; 
+            box-shadow: 0 4px 15px rgba(241, 196, 15, 0.3);
+            transition: 0.3s;
+        }
+        .btn:active { transform: scale(0.95); }
+        
+        .highlight { color: #f1c40f; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="hearts-box" id="h-box"></div>
+
+    <div class="box">
+        <div class="slide-wrapper" id="slider">
+            
+            <div class="slide">
+                <div style="font-size: 85px; margin-bottom: 20px;">🌹👩‍⚕️</div>
+                <h1 class="title">আমার প্রিয় আম্মু</h1>
+                <p>আপনার চরণে আপনার আদরের মারু-র পক্ষ থেকে এক ছোট উপহার।</p>
+                <button class="btn" onclick="move(1)">ডায়েরিটি খুলুন</button>
+            </div>
+
+            <div class="slide">
+                <h1 class="title">সাদা অ্যাপ্রনের আড়ালে</h1>
+                <div class="content">
+                    আম্মু, ছোটবেলা থেকেই আমি আপনাকে আপনার <span class="highlight">প্রাইভেট চেম্বারে</span> রোগীদের সেবা দিতে দেখে বড় হয়েছি। সাদা অ্যাপ্রন পরা অবস্থায় আপনি যখন পরম মমতায় রোগীদের ব্যবস্থাপত্র লিখে দিতেন, তখন আমার মনে হতো আপনি একজন দেবদূত। সারাদিন রোগীদের যন্ত্রণা লাঘব করার যে মহান দায়িত্ব আপনি পালন করেন, তা আমাকে গর্বিত করে। আপনার সেই চেম্বারে যখন কেউ সুস্থ হওয়ার আশা নিয়ে আসত, আপনি তাকে কেবল ঔষধ দেননি, দিয়েছেন পরম আশ্বাস। আপনার এই সততা আর নিষ্ঠা আমার জীবনের শ্রেষ্ঠ শিক্ষা।
+                </div>
+                <button class="btn" onclick="move(2)">পাতা উল্টান</button>
+            </div>
+
+            <div class="slide">
+                <h1 class="title">নিঃস্বার্থ ত্যাগ</h1>
+                <div class="content">
+                    আমি জানি আম্মু, আপনি আমাদের উজ্জ্বল ভবিষ্যতের জন্য কত রাত না ঘুমিয়ে কাটিয়েছেন। চেম্বারের কাজ শেষ করে অনেক দেরিতে বাড়ি ফিরেও আপনি ক্লান্ত শরীরে আমার পড়ার টেবিলে বসতেন। নিজের বিশ্রামের কথা ভুলে আমাদের সব চাহিদা মেটানো—এটি কোনো সাধারণ কাজ নয়। আপনার শরীরের ওপর দিয়ে যে ক্লান্তি যেত, তা আপনি কোনোদিন আমাদের বুঝতে দেননি। আপনার এই নীরব ত্যাগের মর্যাদা আমি আজীবন রক্ষা করতে চাই। আপনি কেবল একজন ডাক্তার নন, আপনি আমাদের পরিবারের সেই বটবৃক্ষ যা আমাদের সবাইকে আগলে রেখেছে।
+                </div>
+                <button class="btn" onclick="move(3)">পরের পাতা</button>
+            </div>
+
+            <div class="slide">
+                <h1 class="title">মমতার পরশ</h1>
+                <div class="content">
+                    মাঝে মাঝে ভাবি, আপনি এত শক্তি কোথায় পান! একজন পেশাদার চিকিৎসক হয়েও আপনি আপনার সন্তানদের প্রতি যে ভালোবাসা দেখিয়েছেন, তা অতুলনীয়। আপনি আমাকে শিখিয়েছেন কীভাবে প্রতিকূল পরিস্থিতিতেও ধৈর্য ধরতে হয়। আপনার ঐ শান্ত শীতল হাত যখন আমার মাথায় পড়ে, তখন পৃথিবীর সমস্ত দুশ্চিন্তা নিমিষেই দূর হয়ে যায়। আম্মু, ৯০০ শব্দ আপনার ভালোবাসার তুলনায় কিছুই নয়। তবুও এই ছোট ডায়েরির মাধ্যমে আপনাকে বলতে চাই, আপনি আমার জীবনের শ্রেষ্ঠ মানুষ।
+                </div>
+                <button class="btn" onclick="move(4)">পরের পাতা</button>
+            </div>
+
+            <div class="slide">
+                <h1 class="title">আমার আইডল</h1>
+                <div class="content">
+                    আম্মু, আপনি আমার জীবনের হিরো। আপনার রোগীদের প্রতি আপনার মমতা আর কাজের প্রতি আপনার ডেডিকেশন আমাকে মুগ্ধ করে। আমি চাই আপনার আদর্শে বড় হতে এবং আপনার মতো একজন ধৈর্যশীল আর দয়ালু মানুষ হতে। স্রষ্টার কাছে আমার একটাই প্রার্থনা—তিনি যেন আপনাকে সবসময় সুস্থ আর কর্মক্ষম রাখেন। আপনার ঐ পবিত্র হাতে যেন সবসময় নিরাময় থাকে। আপনি ভালো থাকলেই আমার পুরো জগত ভালো থাকে। আপনি এভাবেই আমাদের মায়ার চাদরে আবৃত করে রাখবেন চিরকাল।
+                </div>
+                <button class="btn" onclick="move(14)">সমাপ্তি</button>
+            </div>
+
+            <div class="slide">
+                <h1 class="title">ইতি আপনার মারু</h1>
+                <div class="content" style="text-align: center;">
+                    <br><br>
+                    <span style="color: #f1c40f; font-size: 3rem; font-weight: bold;">আই লাভ ইউ আম্মু। ❤️</span><br><br>
+                    <p style="font-size: 1.5rem;">আপনি আমার জীবনের শ্রেষ্ঠ গর্ব।</p>
+                    <h2 style="color: #f1c40f;">আপনার দোয়াই আমার সফলতার পথ।</h2>
+                    <p style="color: #888;">— আপনার চিরকৃতজ্ঞ সন্তান মারু।</p>
+                </div>
+                <button class="btn" onclick="location.reload()">আবার পড়ুন</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Falling Hearts logic
+        function createHearts() {
+            const container = document.getElementById('h-box');
+            for(let i=0; i<50; i++) {
+                let h = document.createElement('div');
+                h.className = 'heart';
+                h.innerText = '❤';
+                h.style.left = Math.random() * 100 + 'vw';
+                h.style.animationDuration = (Math.random() * 2 + 3) + 's';
+                h.style.opacity = Math.random();
+                container.appendChild(h);
+            }
+        }
+        createHearts();
+
+        function move(index) {
+            const slider = document.getElementById('slider');
+            slider.style.transform = `translateX(-${index * (100 / 15)}%)`;
+        }
+    </script>
+</body>
+</html>
